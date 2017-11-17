@@ -15,7 +15,7 @@ the `ITimeService` simply wraps all of that in the case you want to deal with th
 public class Example : MonoBehaviour
 {
    public float Speed = 5;
-   ITimeService _time;
+
    void Start(){
         _time = UnityTimeService.Instance;
    }
@@ -24,7 +24,9 @@ public class Example : MonoBehaviour
    {
      transform.position += movementVector * Speed * time.Delta;
    }
+
+   private ITimeService _time;
 }
 ```
 
-
+Though obviously there is a lot more benefit to been had if the services are injected rather than instantiated inside the script.

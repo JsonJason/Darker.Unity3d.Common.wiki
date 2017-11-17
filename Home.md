@@ -14,6 +14,8 @@ Feel free to peruse and have a look, as per the [License](#LICENSE.MD) you are f
 
 If you would like to contribute, take a look at the [guidelines](CONTRIBUTING.md).
 
+GitHub::Markup.render('CONTRIBUTING.md', "* One\n* Two")
+
 Enjoy,
 
 Jason.

@@ -12,10 +12,19 @@ the `ITimeService` simply wraps all of that in the case you want to deal with th
 
 ```cs
 
-ITimeService time = UnityTimeService.Instance;
-
-transform.position += movementVector * Speed * time.Delta;
-
+public class Example : MonoBehaviour
+{
+   public float Speed = 5;
+   ITimeService _time;
+   void Start(){
+        _time = UnityTimeService.Instance;
+   }
+   
+   void Update()
+   {
+     transform.position += movementVector * Speed * time.Delta;
+   }
+}
 ```
 
 

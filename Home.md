@@ -10,9 +10,9 @@ Some of the common services you might want to wrap would be:
  * [Time](wiki/TimeService)
  * [Input](wiki/InputService)
 
-Feel free to peruse and have a look, as per the [License](master/LICENSE.MD) you are free to use this code as you see fit. I'd appreciate an email if you use it though, it is always nice to know your code helped someone out. Give me a shout over on [JasonStoreyIreland@gmail.com](mailto:JasonStoreyIreland@gmail.com). 
+Feel free to peruse and have a look, as per the [License](repo/blob/master/LICENSE.MD) you are free to use this code as you see fit. I'd appreciate an email if you use it though, it is always nice to know your code helped someone out. Give me a shout over on [JasonStoreyIreland@gmail.com](mailto:JasonStoreyIreland@gmail.com). 
 
-If you would like to contribute, take a look at the [guidelines](master/CONTRIBUTING.md).
+If you would like to contribute, take a look at the [guidelines](repo/blob/master/CONTRIBUTING.md).
 
 Enjoy,
 
